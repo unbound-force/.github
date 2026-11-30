@@ -89,6 +89,8 @@ orgs:
         privacy: closed
         maintainers:
           - jflowers
+          - marcusburghardt
+          - yvonnedevlinrh
         repos:
           dependency-ops: write
       overlords:
