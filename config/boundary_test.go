@@ -30,6 +30,10 @@ var peribolosOwnedFields = []string{
 	"description",
 	"has_projects",
 	"default_branch",
+	"private",
+	// safe-settings' name for the same setting. Visibility is set at
+	// creation by peribolos, so safe-settings must not change it.
+	"visibility",
 }
 
 // safeSettingsOwnedFields are repo-level fields that safe-settings manages.

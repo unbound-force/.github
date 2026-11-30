@@ -36,6 +36,7 @@ Do not configure the same setting through both Peribolos and safe-settings.
 - Team-to-repository permissions
 - Repository descriptions
 - `has_projects`
+- Repository visibility (`private`)
 - Default branches
 
 ### safe-settings owns

@@ -41,6 +41,11 @@ orgs:
         default_branch: main
         description: "Podman image that runs OpenCode and the full Unbound Force toolchain in an isolated, rootless container."
         has_projects: true
+      dependency-ops:
+        default_branch: main
+        description: "Unbound Force's own bump-bot instance: what it covers, how it's configured, and its incident log."
+        has_projects: true
+        private: true
       dewey:
         default_branch: main
         description: "Knowledge graph MCP server for AI agents: semantic search and persistent memory over Logseq and Obsidian vaults, GitHub, web docs and code."
@@ -76,6 +81,16 @@ orgs:
 
     # Teams
     teams:
+      # Owns the private dependency-ops repo. Kept separate from overlords
+      # because uf-divisor is an overlord, and bump-bot's credentials must
+      # not be reachable through a general agent identity.
+      dependency-ops:
+        description: "Owns unbound-force/dependency-ops, the bump-bot instance."
+        privacy: closed
+        maintainers:
+          - jflowers
+        repos:
+          dependency-ops: write
       overlords:
         description: ""
         privacy: closed

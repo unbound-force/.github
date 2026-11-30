@@ -14,6 +14,7 @@ GitHub organization using two complementary tools: **peribolos** and
 | Repo description | peribolos | `org/config.yaml` |
 | Repo has_projects | peribolos | `org/config.yaml` |
 | Repo default_branch | peribolos | `org/config.yaml` |
+| Repo visibility (private) | peribolos | `org/config.yaml` |
 | Repo merge strategies | safe-settings | `safe-settings/settings.yml` |
 | Repo auto-merge, delete-branch | safe-settings | `safe-settings/settings.yml` |
 | Repo has_wiki | safe-settings | `safe-settings/settings.yml` |
@@ -107,7 +108,7 @@ that differ from its suborg defaults.
 1. Create `safe-settings/repos/<repo-name>.yml`.
 2. Set only the fields that differ from the suborg/org defaults.
 3. Do NOT set peribolos-owned fields (`description`, `has_projects`,
-   `default_branch`).
+   `default_branch`, `private`, `visibility`).
 4. Keep label declarations additive: retain the catch-all label exclusion so
    labels not explicitly managed by Safe Settings are preserved. Treat label
    deletion as a separately reviewed change.
@@ -254,8 +255,9 @@ Boundary tests fail when:
   to peribolos first.
 - A repo appears in multiple suborg files -- each repo belongs to exactly
   one suborg.
-- A safe-settings config sets `description`, `has_projects`, or
-  `default_branch` -- these are peribolos-owned fields.
+- A safe-settings config sets `description`, `has_projects`,
+  `default_branch`, `private`, or `visibility` -- these are
+  peribolos-owned fields.
 - A suborg repo list does not match the corresponding ruleset
   `repository_name.include` -- update both files together.
 
