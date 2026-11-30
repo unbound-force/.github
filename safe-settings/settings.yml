@@ -3,7 +3,7 @@
 # extend but not weaken these defaults (enforced by override validators).
 #
 # IMPORTANT: This file must NOT set fields owned by peribolos:
-#   description, has_projects, default_branch
+#   description, has_projects, default_branch, private, visibility
 #
 # Excluded from safe-settings management:
 #   .github: admin repo (avoids circular dependency)
@@ -122,6 +122,7 @@ rulesets:
       repository_name:
         include:
           - containerfile
+          - dependency-ops
           - dewey
           - eval-infra
           - gaze

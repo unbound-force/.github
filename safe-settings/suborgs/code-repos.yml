@@ -9,6 +9,7 @@
 
 suborgrepos:
   - containerfile
+  - dependency-ops
   - dewey
   - eval-infra
   - gaze

@@ -15,6 +15,7 @@
 restrictedRepos:
   include:
     - containerfile
+    - dependency-ops
     - dewey
     - eval-infra
     - gaze
