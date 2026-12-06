@@ -87,6 +87,11 @@ orgs:
       dependency-ops:
         description: "Owns unbound-force/dependency-ops, the bump-bot instance."
         privacy: closed
+        # TEMPORARY: uf-divisor is here so its approval counts as a code
+        # owner's while dependency-ops is being set up. It undoes the
+        # separation above; remove it once the setup PRs have merged.
+        members:
+          - uf-divisor
         maintainers:
           - jflowers
           - marcusburghardt
