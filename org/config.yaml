@@ -12,6 +12,14 @@ orgs:
     has_organization_projects: true
     has_repository_projects: true
     members_can_create_repositories: false
+    # Actions workflow permissions are set through the API; neither
+    # peribolos nor safe-settings has a field for them, and peribolos-drift
+    # won't catch a change. Current values (set 2026-12-07, .github#108):
+    #   default_workflow_permissions: read
+    #   can_approve_pull_request_reviews: false
+    # The second stops a workflow from opening or approving a PR with
+    # GITHUB_TOKEN; workflows that need to open PRs use an App token.
+    # Check: gh api orgs/unbound-force/actions/permissions/workflow
 
     # Org members
     admins:
