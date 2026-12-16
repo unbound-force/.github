@@ -26,11 +26,11 @@ labels:
       description: Tutorial opportunity
 
     # Labels in use on issues and PRs. Without these entries the exclude
-    # rule below would delete them. hold is gh-hud's: it keeps a PR from
+    # rule below would delete them. hold keeps a PR from
     # auto-merging. javascript is Dependabot's npm label.
     - name: hold
       color: 'B60205'
-      description: "gh-hud: don't auto-merge; a person looks first"
+      description: "Don't auto-merge; a person looks first"
 
     - name: javascript
       color: '168700'
@@ -55,7 +55,7 @@ labels:
 # rulesets, so the org ruleset's approval rule still holds.
 #
 # "Build" is ci.yml's job: it builds the site as deploy-gh-pages.yml does.
-# gh-hud auto-merges PRs here, so nothing should merge before it passes.
+# PRs here can auto-merge, so nothing should merge before it passes.
 rulesets:
   - name: "safe-settings: website required checks"
     target: branch
