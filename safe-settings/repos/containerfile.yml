@@ -16,13 +16,13 @@ repository:
     - sandbox
     - opencode
 
-# gh-hud's hold label (it auto-merges PRs here). Without this entry a sync
+# The hold label (PRs here can auto-merge). Without this entry a sync
 # would delete it, and with it the hold on any PR that carries it.
 labels:
   include:
     - name: hold
       color: 'B60205'
-      description: "gh-hud: don't auto-merge; a person looks first"
+      description: "Don't auto-merge; a person looks first"
   exclude:
     - name: ".*"
 
@@ -34,7 +34,7 @@ labels:
 # jflowers/ship's container-image.yml), which build and smoke-test the image
 # on every PR to main. build-base.yml only runs for PRs that touch
 # Containerfile.base, so its checks can't be required.
-# gh-hud auto-merges PRs here, so nothing should merge before CI.
+# PRs here can auto-merge, so nothing should merge before CI.
 rulesets:
   - name: "safe-settings: containerfile required checks"
     target: branch

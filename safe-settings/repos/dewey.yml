@@ -19,7 +19,7 @@ repository:
 
 # Labels in use on issues and PRs. Without these entries the org's
 # exclude rule would delete them on a sync. hold and human-gate are
-# gh-hud's (it auto-merges PRs here); github_actions and go are
+# merge gates (PRs here can auto-merge); github_actions and go are
 # Dependabot's. Colors are quoted and keep GitHub's stored case:
 # safe-settings compares them as exact strings.
 labels:
@@ -37,7 +37,7 @@ labels:
 
     - name: "hold"
       color: 'B60205'
-      description: "gh-hud: don't auto-merge; a person looks first"
+      description: "Don't auto-merge; a person looks first"
 
     - name: "human-gate"
       color: 'd93f0b'

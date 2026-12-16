@@ -13,13 +13,13 @@ repository:
     - homebrew
     - homebrew-tap
 
-# gh-hud's hold label (it auto-merges PRs here). Without this entry a sync
+# The hold label (PRs here can auto-merge). Without this entry a sync
 # would delete it, and with it the hold on any PR that carries it.
 labels:
   include:
     - name: hold
       color: 'B60205'
-      description: "gh-hud: don't auto-merge; a person looks first"
+      description: "Don't auto-merge; a person looks first"
   exclude:
     - name: ".*"
 
@@ -27,7 +27,7 @@ labels:
 # repos ruleset and keeps its classic branch protection.
 #
 # "Audit" is ci.yml's job: brew readall plus the cask audit the release
-# workflows run. gh-hud auto-merges PRs here, so nothing should merge
+# workflows run. PRs here can auto-merge, so nothing should merge
 # before it passes. Release automation pushes formulae straight to main
 # with a repository admin's token (HOMEBREW_TAP_TOKEN), so repo admins
 # (RepositoryRole 5) bypass this ruleset, as they bypass the classic

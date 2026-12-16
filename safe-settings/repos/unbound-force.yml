@@ -139,10 +139,10 @@ labels:
       color: 'FBCA04'
       description: "PR risk: moderate"
 
-    # Used by gh-hud to block auto-merge.
+    # Used to block auto-merge.
     - name: hold
       color: 'B60205'
-      description: "gh-hud: don't auto-merge; a person looks first"
+      description: "Don't auto-merge; a person looks first"
   exclude:
     - name: ".*"
 
